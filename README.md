@@ -1,5 +1,15 @@
 # Measuring Attention Head Importance Below the Accuracy Floor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25176776.svg)](https://doi.org/10.5281/zenodo.25176776)
+
+## Paper
+
+Preprint: [Measuring Attention Head Importance Below the Accuracy Floor](https://doi.org/10.5281/zenodo.25176776), Zenodo, 2026. DOI: 10.5281/zenodo.25176776. This repository holds the code and results for the paper.
+
+## Abstract
+
+Attention head pruning studies usually report exact-match accuracy. We ask when that metric stops being informative and how reliably a gradient importance ranking picks the heads it prunes. We prune the lowest-ranked 10%, 20%, 30%, and 50% of heads in five models from 124M to 2.6B parameters (GPT-2 small and Medium, Qwen2.5, Llama 3.2, and Gemma 2) on GSM8K and TriviaQA, and compare accuracy with logit difference and with Kullback–Leibler (KL) divergence from the unpruned next-token distribution. GPT-2 starts near the accuracy floor, and by 20% pruning GSM8K accuracy is at most 2.7% in every model. Beyond that point KL keeps separating the pruning levels in four of the five models. In GPT-2 small it varies without trend, and logit difference responds in some settings and stays flat in others. Where baseline headroom remains, accuracy tracks pruning well. In a GPT-2 small control, gradient-selected accuracy falls within the range of 10 random-pruning draws at every level. Ten-resample audits in four models give Spearman correlations of at least 0.976 over all heads (0.77 for Gemma 2 on TriviaQA), while the heads pruned at 10% reach a minimum Jaccard overlap of 0.56 to 0.73 (0.27 for Gemma 2 on TriviaQA). We recommend reporting a distributional measure beside accuracy and auditing ranking stability on the pruned set.
+
 ## Overview
 
 Code and results for a study of gradient-based attention head importance and head pruning in five pretrained models ranging from 124M to 2.6B parameters (GPT-2 small, GPT-2 Medium, Qwen2.5 1.5B, Llama 3.2 1B, Gemma 2 2B) on GSM8K and TriviaQA. The paper tests two instruments that pruning studies rely on: the metric that records what pruning did, and the importance ranking that decides what to prune. It compares exact-match accuracy with logit difference and KL divergence from the unpruned next-token distribution, runs a random pruning control, and audits how stable the ranking is on the exact set of heads that gets pruned.
@@ -125,6 +135,22 @@ Jupyter (`jupyter notebook`) or `jupyter nbconvert --execute`.
 **Minimum GPU memory** (the paper used one 16 GB T4 throughout): Qwen2.5-1.5B and Llama-3.2-1B
 fit well within 16 GB in fp32; Gemma-2-2B in fp32 is the tightest fit of the five and is the one
 most likely to require the full 16 GB.
+
+## Citation
+
+If you use this code or results, please cite:
+
+```bibtex
+@misc{pathan2026attention,
+  title     = {Measuring Attention Head Importance Below the Accuracy Floor},
+  author    = {Pathan, Khadhar Hameed Khan},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25176776},
+  url       = {https://doi.org/10.5281/zenodo.25176776},
+  note      = {Preprint}
+}
+```
 
 ## License
 

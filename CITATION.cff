@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Measuring Attention Head Importance Below the Accuracy Floor"
+type: article
+authors:
+  - family-names: "Pathan"
+    given-names: "Khadhar Hameed Khan"
+doi: "10.5281/zenodo.25176776"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/Hameed1117/attention-head-importance-below-accuracy-floor"
