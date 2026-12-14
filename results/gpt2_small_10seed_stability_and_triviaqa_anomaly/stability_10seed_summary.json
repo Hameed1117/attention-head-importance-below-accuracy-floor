@@ -1,0 +1,70 @@
+{
+  "gsm8k": {
+    "spearman": {
+      "mean": 0.991,
+      "median": 0.992,
+      "std": 0.0029,
+      "min": 0.9807,
+      "max": 0.9956,
+      "n_pairs": 45
+    },
+    "top20_jaccard": {
+      "mean": 0.8535,
+      "median": 0.8182,
+      "std": 0.0554,
+      "min": 0.7391,
+      "max": 1.0,
+      "n_pairs": 45
+    },
+    "bottom14_jaccard": {
+      "mean": 0.7669,
+      "median": 0.75,
+      "std": 0.0911,
+      "min": 0.5556,
+      "max": 1.0,
+      "n_pairs": 45
+    },
+    "bottom29_jaccard": {
+      "mean": 0.8035,
+      "median": 0.8125,
+      "std": 0.0626,
+      "min": 0.6111,
+      "max": 0.9333,
+      "n_pairs": 45
+    }
+  },
+  "trivia": {
+    "spearman": {
+      "mean": 0.9866,
+      "median": 0.9867,
+      "std": 0.0035,
+      "min": 0.9763,
+      "max": 0.994,
+      "n_pairs": 45
+    },
+    "top20_jaccard": {
+      "mean": 0.7694,
+      "median": 0.7391,
+      "std": 0.0722,
+      "min": 0.6,
+      "max": 0.9048,
+      "n_pairs": 45
+    },
+    "bottom14_jaccard": {
+      "mean": 0.7986,
+      "median": 0.75,
+      "std": 0.0825,
+      "min": 0.6471,
+      "max": 1.0,
+      "n_pairs": 45
+    },
+    "bottom29_jaccard": {
+      "mean": 0.8708,
+      "median": 0.871,
+      "std": 0.0471,
+      "min": 0.8125,
+      "max": 1.0,
+      "n_pairs": 45
+    }
+  }
+}

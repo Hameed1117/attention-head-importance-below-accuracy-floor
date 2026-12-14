@@ -1,0 +1,11 @@
+{
+  "model": "GPT-2 Small",
+  "pruning_level": "0%",
+  "heads_pruned": 0,
+  "total_heads": 144,
+  "gsm8k_accuracy": 4.0,
+  "triviaqa_accuracy": 8.0,
+  "gsm8k_correct": 2,
+  "triviaqa_correct": 4,
+  "samples_per_task": 50
+}

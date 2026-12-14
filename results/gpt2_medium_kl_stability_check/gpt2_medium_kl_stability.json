@@ -1,0 +1,582 @@
+{
+  "seed_0": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3394,
+      "logit_diff_trivia": -4.7468,
+      "kl_gsm8k": 0.0398,
+      "kl_trivia": 0.0303
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.7771,
+      "logit_diff_trivia": -4.643,
+      "kl_gsm8k": 0.1919,
+      "kl_trivia": 0.1421
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.2887,
+      "logit_diff_trivia": -4.8512,
+      "kl_gsm8k": 0.3024,
+      "kl_trivia": 0.2166
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6442,
+      "logit_diff_trivia": -4.8064,
+      "kl_gsm8k": 0.8543,
+      "kl_trivia": 0.5742
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.2688,
+      "logit_diff_trivia": -4.6322,
+      "kl_gsm8k": 0.0949,
+      "kl_trivia": 0.0378
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.0758,
+      "logit_diff_trivia": -4.413,
+      "kl_gsm8k": 0.2393,
+      "kl_trivia": 0.119
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.0091,
+      "logit_diff_trivia": -3.901,
+      "kl_gsm8k": 0.5961,
+      "kl_trivia": 0.4235
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6982,
+      "logit_diff_trivia": -4.9086,
+      "kl_gsm8k": 1.0348,
+      "kl_trivia": 0.8985
+    }
+  },
+  "seed_1": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.5613,
+      "logit_diff_trivia": -4.8767,
+      "kl_gsm8k": 0.0596,
+      "kl_trivia": 0.0416
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.8021,
+      "logit_diff_trivia": -4.6641,
+      "kl_gsm8k": 0.1553,
+      "kl_trivia": 0.1258
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.2981,
+      "logit_diff_trivia": -4.7886,
+      "kl_gsm8k": 0.3162,
+      "kl_trivia": 0.2273
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.1416,
+      "logit_diff_trivia": -4.3812,
+      "kl_gsm8k": 1.2631,
+      "kl_trivia": 0.7327
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.2491,
+      "logit_diff_trivia": -4.6369,
+      "kl_gsm8k": 0.1051,
+      "kl_trivia": 0.0352
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.939,
+      "logit_diff_trivia": -4.3985,
+      "kl_gsm8k": 0.222,
+      "kl_trivia": 0.1192
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -3.9778,
+      "logit_diff_trivia": -3.9587,
+      "kl_gsm8k": 0.5942,
+      "kl_trivia": 0.4003
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6089,
+      "logit_diff_trivia": -4.6712,
+      "kl_gsm8k": 1.0632,
+      "kl_trivia": 0.8275
+    }
+  },
+  "seed_2": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3942,
+      "logit_diff_trivia": -4.8169,
+      "kl_gsm8k": 0.0423,
+      "kl_trivia": 0.0366
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.7599,
+      "logit_diff_trivia": -4.6203,
+      "kl_gsm8k": 0.1676,
+      "kl_trivia": 0.1322
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.2234,
+      "logit_diff_trivia": -4.7192,
+      "kl_gsm8k": 0.3073,
+      "kl_trivia": 0.2001
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.9559,
+      "logit_diff_trivia": -4.8996,
+      "kl_gsm8k": 1.2085,
+      "kl_trivia": 0.6451
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.1894,
+      "logit_diff_trivia": -4.6416,
+      "kl_gsm8k": 0.0928,
+      "kl_trivia": 0.0329
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.1073,
+      "logit_diff_trivia": -4.5119,
+      "kl_gsm8k": 0.2364,
+      "kl_trivia": 0.1139
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.109,
+      "logit_diff_trivia": -3.9568,
+      "kl_gsm8k": 0.5511,
+      "kl_trivia": 0.4019
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.3941,
+      "logit_diff_trivia": -4.2649,
+      "kl_gsm8k": 1.0395,
+      "kl_trivia": 0.7427
+    }
+  },
+  "seed_3": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4725,
+      "logit_diff_trivia": -4.8069,
+      "kl_gsm8k": 0.0413,
+      "kl_trivia": 0.0272
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.8917,
+      "logit_diff_trivia": -4.717,
+      "kl_gsm8k": 0.1285,
+      "kl_trivia": 0.1083
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.1523,
+      "logit_diff_trivia": -4.7858,
+      "kl_gsm8k": 0.3509,
+      "kl_trivia": 0.1998
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.7357,
+      "logit_diff_trivia": -5.1801,
+      "kl_gsm8k": 0.986,
+      "kl_trivia": 0.7465
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4408,
+      "logit_diff_trivia": -4.6066,
+      "kl_gsm8k": 0.1245,
+      "kl_trivia": 0.0421
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.3147,
+      "logit_diff_trivia": -4.4721,
+      "kl_gsm8k": 0.3172,
+      "kl_trivia": 0.1604
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.5418,
+      "logit_diff_trivia": -4.3215,
+      "kl_gsm8k": 0.4142,
+      "kl_trivia": 0.2819
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -4.0261,
+      "logit_diff_trivia": -5.547,
+      "kl_gsm8k": 1.0054,
+      "kl_trivia": 0.8537
+    }
+  },
+  "seed_4": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4059,
+      "logit_diff_trivia": -4.7727,
+      "kl_gsm8k": 0.0395,
+      "kl_trivia": 0.0285
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.8429,
+      "logit_diff_trivia": -4.687,
+      "kl_gsm8k": 0.1552,
+      "kl_trivia": 0.1141
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.19,
+      "logit_diff_trivia": -4.8437,
+      "kl_gsm8k": 0.3163,
+      "kl_trivia": 0.2058
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.5986,
+      "logit_diff_trivia": -4.6829,
+      "kl_gsm8k": 0.8454,
+      "kl_trivia": 0.5747
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3052,
+      "logit_diff_trivia": -4.6399,
+      "kl_gsm8k": 0.1124,
+      "kl_trivia": 0.0359
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.0978,
+      "logit_diff_trivia": -4.4408,
+      "kl_gsm8k": 0.2334,
+      "kl_trivia": 0.1299
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.6815,
+      "logit_diff_trivia": -5.5474,
+      "kl_gsm8k": 1.6408,
+      "kl_trivia": 1.2109
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6292,
+      "logit_diff_trivia": -4.438,
+      "kl_gsm8k": 1.0459,
+      "kl_trivia": 0.8201
+    }
+  },
+  "seed_5": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.2849,
+      "logit_diff_trivia": -4.7774,
+      "kl_gsm8k": 0.0364,
+      "kl_trivia": 0.0342
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.8137,
+      "logit_diff_trivia": -4.6404,
+      "kl_gsm8k": 0.1658,
+      "kl_trivia": 0.1233
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.1646,
+      "logit_diff_trivia": -4.8004,
+      "kl_gsm8k": 0.3318,
+      "kl_trivia": 0.1994
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -4.0183,
+      "logit_diff_trivia": -4.9313,
+      "kl_gsm8k": 1.0348,
+      "kl_trivia": 0.6303
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3806,
+      "logit_diff_trivia": -4.6162,
+      "kl_gsm8k": 0.1046,
+      "kl_trivia": 0.0377
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.1352,
+      "logit_diff_trivia": -4.5126,
+      "kl_gsm8k": 0.213,
+      "kl_trivia": 0.1062
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.482,
+      "logit_diff_trivia": -4.0611,
+      "kl_gsm8k": 0.4438,
+      "kl_trivia": 0.3168
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.3202,
+      "logit_diff_trivia": -4.2485,
+      "kl_gsm8k": 1.1094,
+      "kl_trivia": 0.7064
+    }
+  },
+  "seed_6": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4604,
+      "logit_diff_trivia": -4.763,
+      "kl_gsm8k": 0.0434,
+      "kl_trivia": 0.0315
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.8446,
+      "logit_diff_trivia": -4.6858,
+      "kl_gsm8k": 0.1655,
+      "kl_trivia": 0.1275
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.1272,
+      "logit_diff_trivia": -4.8259,
+      "kl_gsm8k": 0.3448,
+      "kl_trivia": 0.2239
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.1469,
+      "logit_diff_trivia": -4.4718,
+      "kl_gsm8k": 1.0373,
+      "kl_trivia": 0.6178
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4233,
+      "logit_diff_trivia": -4.647,
+      "kl_gsm8k": 0.1284,
+      "kl_trivia": 0.0435
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.974,
+      "logit_diff_trivia": -4.3757,
+      "kl_gsm8k": 0.2312,
+      "kl_trivia": 0.115
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.0559,
+      "logit_diff_trivia": -3.9273,
+      "kl_gsm8k": 0.5295,
+      "kl_trivia": 0.3636
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.286,
+      "logit_diff_trivia": -4.1625,
+      "kl_gsm8k": 1.1484,
+      "kl_trivia": 0.7088
+    }
+  },
+  "seed_7": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.516,
+      "logit_diff_trivia": -4.7984,
+      "kl_gsm8k": 0.0514,
+      "kl_trivia": 0.0343
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.5004,
+      "logit_diff_trivia": -4.6251,
+      "kl_gsm8k": 0.1848,
+      "kl_trivia": 0.1149
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.225,
+      "logit_diff_trivia": -4.7515,
+      "kl_gsm8k": 0.3293,
+      "kl_trivia": 0.198
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.2612,
+      "logit_diff_trivia": -4.4617,
+      "kl_gsm8k": 1.0578,
+      "kl_trivia": 0.6495
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.2962,
+      "logit_diff_trivia": -4.6382,
+      "kl_gsm8k": 0.1082,
+      "kl_trivia": 0.0366
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.7821,
+      "logit_diff_trivia": -4.2336,
+      "kl_gsm8k": 0.3312,
+      "kl_trivia": 0.2101
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.4258,
+      "logit_diff_trivia": -4.1207,
+      "kl_gsm8k": 0.4792,
+      "kl_trivia": 0.3197
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6484,
+      "logit_diff_trivia": -4.5199,
+      "kl_gsm8k": 1.1249,
+      "kl_trivia": 0.7898
+    }
+  },
+  "seed_8": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.4896,
+      "logit_diff_trivia": -4.8022,
+      "kl_gsm8k": 0.0534,
+      "kl_trivia": 0.0429
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.6327,
+      "logit_diff_trivia": -4.6251,
+      "kl_gsm8k": 0.1851,
+      "kl_trivia": 0.1392
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.1591,
+      "logit_diff_trivia": -4.7875,
+      "kl_gsm8k": 0.3384,
+      "kl_trivia": 0.2079
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.0535,
+      "logit_diff_trivia": -4.7575,
+      "kl_gsm8k": 1.1461,
+      "kl_trivia": 0.6591
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.293,
+      "logit_diff_trivia": -4.6529,
+      "kl_gsm8k": 0.0928,
+      "kl_trivia": 0.0357
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.0351,
+      "logit_diff_trivia": -4.4133,
+      "kl_gsm8k": 0.3102,
+      "kl_trivia": 0.1524
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.604,
+      "logit_diff_trivia": -4.2338,
+      "kl_gsm8k": 0.4486,
+      "kl_trivia": 0.3015
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.4651,
+      "logit_diff_trivia": -4.4957,
+      "kl_gsm8k": 1.1023,
+      "kl_trivia": 0.7388
+    }
+  },
+  "seed_9": {
+    "gsm8k_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3704,
+      "logit_diff_trivia": -4.8661,
+      "kl_gsm8k": 0.0426,
+      "kl_trivia": 0.0411
+    },
+    "gsm8k_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -4.6676,
+      "logit_diff_trivia": -4.6393,
+      "kl_gsm8k": 0.169,
+      "kl_trivia": 0.1185
+    },
+    "gsm8k_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.2351,
+      "logit_diff_trivia": -4.8526,
+      "kl_gsm8k": 0.3022,
+      "kl_trivia": 0.2089
+    },
+    "gsm8k_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.6781,
+      "logit_diff_trivia": -4.7801,
+      "kl_gsm8k": 1.0471,
+      "kl_trivia": 0.6162
+    },
+    "trivia_imp_10pct": {
+      "n_heads_pruned": 38,
+      "logit_diff_gsm8k": -5.3692,
+      "logit_diff_trivia": -4.5977,
+      "kl_gsm8k": 0.1209,
+      "kl_trivia": 0.0435
+    },
+    "trivia_imp_20pct": {
+      "n_heads_pruned": 77,
+      "logit_diff_gsm8k": -5.0374,
+      "logit_diff_trivia": -4.2958,
+      "kl_gsm8k": 0.3569,
+      "kl_trivia": 0.1966
+    },
+    "trivia_imp_30pct": {
+      "n_heads_pruned": 115,
+      "logit_diff_gsm8k": -4.1759,
+      "logit_diff_trivia": -4.1846,
+      "kl_gsm8k": 0.5631,
+      "kl_trivia": 0.3637
+    },
+    "trivia_imp_50pct": {
+      "n_heads_pruned": 192,
+      "logit_diff_gsm8k": -3.8054,
+      "logit_diff_trivia": -4.7744,
+      "kl_gsm8k": 0.9379,
+      "kl_trivia": 0.7157
+    }
+  }
+}

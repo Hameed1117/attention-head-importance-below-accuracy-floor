@@ -1,0 +1,210 @@
+{
+  "10pct": [
+    {
+      "seed": 0,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 3.3
+    },
+    {
+      "seed": 1,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 2.0
+    },
+    {
+      "seed": 2,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 3.3
+    },
+    {
+      "seed": 3,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 4,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 5,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 6,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 4.0
+    },
+    {
+      "seed": 7,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 8,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 3.3
+    },
+    {
+      "seed": 9,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 2.0
+    }
+  ],
+  "20pct": [
+    {
+      "seed": 0,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 2.0
+    },
+    {
+      "seed": 1,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 2,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 2.7
+    },
+    {
+      "seed": 3,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 4,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 5,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 6,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 2.7
+    },
+    {
+      "seed": 7,
+      "acc_gsm8k": 2.0,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 8,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 9,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.0
+    }
+  ],
+  "30pct": [
+    {
+      "seed": 0,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 4.0
+    },
+    {
+      "seed": 1,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 2,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 3,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 2.0
+    },
+    {
+      "seed": 4,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 5,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 6,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 7,
+      "acc_gsm8k": 1.3,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 8,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 9,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.0
+    }
+  ],
+  "50pct": [
+    {
+      "seed": 0,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 1,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 2,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 3,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.7
+    },
+    {
+      "seed": 4,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 5,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 6,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 2.7
+    },
+    {
+      "seed": 7,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 0.0
+    },
+    {
+      "seed": 8,
+      "acc_gsm8k": 0.0,
+      "acc_trivia": 1.3
+    },
+    {
+      "seed": 9,
+      "acc_gsm8k": 0.7,
+      "acc_trivia": 0.0
+    }
+  ]
+}

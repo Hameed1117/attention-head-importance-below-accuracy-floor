@@ -1,0 +1,82 @@
+{
+  "gsm8k_10pct": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "jaccard": 1.0,
+      "overlap": 14
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "jaccard": 1.0,
+      "overlap": 14
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "jaccard": 1.0,
+      "overlap": 14
+    }
+  ],
+  "trivia_10pct": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "jaccard": 0.6470588235294118,
+      "overlap": 11
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "jaccard": 0.8666666666666667,
+      "overlap": 13
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "jaccard": 0.75,
+      "overlap": 12
+    }
+  ],
+  "gsm8k_20pct": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "jaccard": 0.9333333333333333,
+      "overlap": 28
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "jaccard": 0.8709677419354839,
+      "overlap": 27
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "jaccard": 0.8125,
+      "overlap": 26
+    }
+  ],
+  "trivia_20pct": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "jaccard": 0.8125,
+      "overlap": 26
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "jaccard": 0.8709677419354839,
+      "overlap": 27
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "jaccard": 0.8125,
+      "overlap": 26
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "label": "baseline (0% pruned)",
+    "n_pruned": 0,
+    "gsm8k_acc": 0.04,
+    "trivia_acc": 0.04
+  },
+  {
+    "label": "GSM8K-importance pruned 10% (14 heads)",
+    "n_pruned": 14,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 0.0
+  },
+  {
+    "label": "GSM8K-importance pruned 20% (29 heads)",
+    "n_pruned": 29,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 0.0
+  },
+  {
+    "label": "TriviaQA-importance pruned 10% (14 heads)",
+    "n_pruned": 14,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 0.06
+  },
+  {
+    "label": "TriviaQA-importance pruned 20% (29 heads)",
+    "n_pruned": 29,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 0.0
+  }
+]

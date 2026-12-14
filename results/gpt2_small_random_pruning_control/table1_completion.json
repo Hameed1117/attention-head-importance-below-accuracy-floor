@@ -1,0 +1,18 @@
+{
+  "gsm8k_imp_30pct": {
+    "acc_gsm8k": 0.0,
+    "acc_trivia": 0.7
+  },
+  "gsm8k_imp_50pct": {
+    "acc_gsm8k": 0.0,
+    "acc_trivia": 0.0
+  },
+  "trivia_imp_30pct": {
+    "acc_gsm8k": 0.7,
+    "acc_trivia": 0.0
+  },
+  "trivia_imp_50pct": {
+    "acc_gsm8k": 0.0,
+    "acc_trivia": 0.7
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "input_text": "The capital of France is",
+  "tokens": [
+    "The",
+    "\u0120capital",
+    "\u0120of",
+    "\u0120France",
+    "\u0120is"
+  ]
+}

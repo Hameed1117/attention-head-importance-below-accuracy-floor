@@ -1,0 +1,21 @@
+# Files over GitHub's 100 MB limit (kept locally, not pushed — see README for download link)
+*.pt
+
+# macOS / editor / notebook system files
+.DS_Store
+.ipynb_checkpoints/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Kept on disk, not pushed
+figures/
+*.png
+docs/
+MIGRATION_MAP.md
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+archive/

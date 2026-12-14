@@ -1,0 +1,54 @@
+{
+  "suffix": "\nFinal answer: ",
+  "baseline_forced_logit_diff_gsm": -0.53,
+  "conditions": [
+    {
+      "rank_task": "gsm8k",
+      "pct": 10,
+      "forced_logit_diff_gsm": -0.58,
+      "forced_kl_gsm": 0.11
+    },
+    {
+      "rank_task": "gsm8k",
+      "pct": 20,
+      "forced_logit_diff_gsm": -0.99,
+      "forced_kl_gsm": 0.75
+    },
+    {
+      "rank_task": "gsm8k",
+      "pct": 30,
+      "forced_logit_diff_gsm": -0.81,
+      "forced_kl_gsm": 1.04
+    },
+    {
+      "rank_task": "gsm8k",
+      "pct": 50,
+      "forced_logit_diff_gsm": -2.45,
+      "forced_kl_gsm": 2.81
+    },
+    {
+      "rank_task": "trivia",
+      "pct": 10,
+      "forced_logit_diff_gsm": -0.61,
+      "forced_kl_gsm": 0.11
+    },
+    {
+      "rank_task": "trivia",
+      "pct": 20,
+      "forced_logit_diff_gsm": -0.66,
+      "forced_kl_gsm": 0.32
+    },
+    {
+      "rank_task": "trivia",
+      "pct": 30,
+      "forced_logit_diff_gsm": -0.6,
+      "forced_kl_gsm": 0.6
+    },
+    {
+      "rank_task": "trivia",
+      "pct": 50,
+      "forced_logit_diff_gsm": -0.57,
+      "forced_kl_gsm": 0.53
+    }
+  ]
+}

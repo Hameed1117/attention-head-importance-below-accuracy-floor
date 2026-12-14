@@ -1,0 +1,48 @@
+{
+  "gsm8k_stability": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "spearman_rho": 0.9925930391447635,
+      "jaccard": 0.8181818181818182,
+      "overlap": 18
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "spearman_rho": 0.992741741017603,
+      "jaccard": 0.8181818181818182,
+      "overlap": 18
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "spearman_rho": 0.9914235190097259,
+      "jaccard": 0.7391304347826086,
+      "overlap": 17
+    }
+  ],
+  "trivia_stability": [
+    {
+      "seed_a": 42,
+      "seed_b": 123,
+      "spearman_rho": 0.9872277148139218,
+      "jaccard": 0.7391304347826086,
+      "overlap": 17
+    },
+    {
+      "seed_a": 42,
+      "seed_b": 999,
+      "spearman_rho": 0.989518527449562,
+      "jaccard": 0.6666666666666666,
+      "overlap": 16
+    },
+    {
+      "seed_a": 123,
+      "seed_b": 999,
+      "spearman_rho": 0.9872518286311389,
+      "jaccard": 0.6666666666666666,
+      "overlap": 16
+    }
+  ]
+}

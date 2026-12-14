@@ -1,0 +1,15 @@
+{
+  "model": "gpt2-medium",
+  "n_layers": 24,
+  "n_heads": 16,
+  "gsm8k_top_head": {
+    "layer": 13,
+    "head": 7,
+    "score": 0.20335237354040145
+  },
+  "trivia_top_head": {
+    "layer": 9,
+    "head": 1,
+    "score": 0.3037003254890442
+  }
+}

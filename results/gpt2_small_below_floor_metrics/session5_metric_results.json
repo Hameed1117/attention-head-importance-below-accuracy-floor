@@ -1,0 +1,101 @@
+[
+  {
+    "label": "baseline (0% pruned)",
+    "gsm8k_logit_diff_mean": -5.450648295084635,
+    "gsm8k_nll_mean": 7.543388039271036,
+    "gsm8k_kl_mean": 0.0,
+    "trivia_logit_diff_mean": -5.290437291463216,
+    "trivia_nll_mean": 5.7227405027548475,
+    "trivia_kl_mean": 0.0,
+    "gsm8k_acc": 2.0,
+    "trivia_acc": 3.3
+  },
+  {
+    "label": "GSM8K importance pruned 10pct",
+    "gsm8k_logit_diff_mean": -7.2778881072998045,
+    "gsm8k_nll_mean": 9.072015946706136,
+    "gsm8k_kl_mean": 1.2441596794128418,
+    "trivia_logit_diff_mean": -6.475723845163981,
+    "trivia_nll_mean": 7.358674100240072,
+    "trivia_kl_mean": 1.3931292814016343,
+    "gsm8k_acc": 0.7,
+    "trivia_acc": 2.7
+  },
+  {
+    "label": "GSM8K importance pruned 20pct",
+    "gsm8k_logit_diff_mean": -4.759265009562174,
+    "gsm8k_nll_mean": 8.367138442993165,
+    "gsm8k_kl_mean": 2.2294398359457652,
+    "trivia_logit_diff_mean": -5.7557903544108076,
+    "trivia_nll_mean": 7.7206763792037965,
+    "trivia_kl_mean": 1.5442366941769918,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 0.0
+  },
+  {
+    "label": "GSM8K importance pruned 30pct",
+    "gsm8k_logit_diff_mean": -5.5343167622884115,
+    "gsm8k_nll_mean": 8.240722694396972,
+    "gsm8k_kl_mean": 0.6195317809780438,
+    "trivia_logit_diff_mean": -6.341230087280273,
+    "trivia_nll_mean": 7.484090678691864,
+    "trivia_kl_mean": 0.42653389086325966,
+    "gsm8k_acc": null,
+    "trivia_acc": null
+  },
+  {
+    "label": "GSM8K importance pruned 50pct",
+    "gsm8k_logit_diff_mean": -4.720767644246419,
+    "gsm8k_nll_mean": 7.797903906504313,
+    "gsm8k_kl_mean": 1.8759300061066946,
+    "trivia_logit_diff_mean": -6.275734354654948,
+    "trivia_nll_mean": 7.751870929400126,
+    "trivia_kl_mean": 0.9815057631333669,
+    "gsm8k_acc": null,
+    "trivia_acc": null
+  },
+  {
+    "label": "TriviaQA importance pruned 10pct",
+    "gsm8k_logit_diff_mean": -8.901804348627726,
+    "gsm8k_nll_mean": 9.808872585296632,
+    "gsm8k_kl_mean": 1.3239601385593414,
+    "trivia_logit_diff_mean": -9.08090748945872,
+    "trivia_nll_mean": 8.182987999916076,
+    "trivia_kl_mean": 2.8091415304938954,
+    "gsm8k_acc": 0.0,
+    "trivia_acc": 4.0
+  },
+  {
+    "label": "TriviaQA importance pruned 20pct",
+    "gsm8k_logit_diff_mean": -9.241599787076314,
+    "gsm8k_nll_mean": 10.855977497100831,
+    "gsm8k_kl_mean": 1.9632828072706858,
+    "trivia_logit_diff_mean": -7.783973418871562,
+    "trivia_nll_mean": 8.654184331049521,
+    "trivia_kl_mean": 1.53758109609286,
+    "gsm8k_acc": 0.7,
+    "trivia_acc": 0.7
+  },
+  {
+    "label": "TriviaQA importance pruned 30pct",
+    "gsm8k_logit_diff_mean": -4.518225450515747,
+    "gsm8k_nll_mean": 7.445335275332133,
+    "gsm8k_kl_mean": 0.9092397127548854,
+    "trivia_logit_diff_mean": -6.792595418294271,
+    "trivia_nll_mean": 8.607039127349854,
+    "trivia_kl_mean": 1.0255323006709416,
+    "gsm8k_acc": null,
+    "trivia_acc": null
+  },
+  {
+    "label": "TriviaQA importance pruned 50pct",
+    "gsm8k_logit_diff_mean": -6.007443351745605,
+    "gsm8k_nll_mean": 8.361083319981892,
+    "gsm8k_kl_mean": 1.0623129177093507,
+    "trivia_logit_diff_mean": -8.27867655436198,
+    "trivia_nll_mean": 9.561389217376709,
+    "trivia_kl_mean": 1.3483166873455048,
+    "gsm8k_acc": null,
+    "trivia_acc": null
+  }
+]
